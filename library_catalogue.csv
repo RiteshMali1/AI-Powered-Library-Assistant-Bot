@@ -1,0 +1,46 @@
+book_id,title,author,category,level,status,shelf,description
+B001,Python Crash Course,Eric Matthes,Python,Beginner,Available,A1,Practical introduction to Python with exercises and projects.
+B002,Automate the Boring Stuff with Python,Al Sweigart,Python,Beginner,Available,A2,Python automation for everyday tasks.
+B003,Head First Python,Paul Barry,Python,Beginner,Available,A3,Visual introduction to Python programming.
+B004,Fluent Python,Luciano Ramalho,Python,Advanced,Issued,A4,Advanced Python language features and idioms.
+B005,Effective Python,Brett Slatkin,Python,Intermediate,Available,A5,Best practices for writing Python programs.
+B006,Python for Data Analysis,Wes McKinney,Data Science,Intermediate,Available,A6,Data manipulation and analysis using pandas and Python.
+B007,Artificial Intelligence: A Modern Approach,Stuart Russell; Peter Norvig,Artificial Intelligence,Advanced,Available,B1,"Foundations of intelligent agents, search and reasoning."
+B008,Artificial Intelligence: Foundations of Computational Agents,David Poole; Alan Mackworth,Artificial Intelligence,Intermediate,Available,B2,"Intelligent agents, planning and reasoning."
+B009,Artificial Intelligence: A Guide for Thinking Humans,Melanie Mitchell,Artificial Intelligence,Beginner,Available,B3,Accessible overview of AI and its limitations.
+B010,"Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",Aurélien Géron,Machine Learning,Intermediate,Issued,B4,Practical machine learning and neural networks.
+B011,Introduction to Machine Learning with Python,Andreas Müller; Sarah Guido,Machine Learning,Beginner,Available,B5,Applied machine learning with scikit-learn.
+B012,Machine Learning: A Probabilistic Perspective,Kevin Murphy,Machine Learning,Advanced,Available,B6,Probabilistic models and machine learning foundations.
+B013,Deep Learning,Ian Goodfellow; Yoshua Bengio; Aaron Courville,Deep Learning,Advanced,Issued,C1,Neural networks and deep learning theory.
+B014,Deep Learning with Python,François Chollet,Deep Learning,Intermediate,Available,C2,Practical neural networks using Keras.
+B015,Neural Networks and Deep Learning,Michael Nielsen,Deep Learning,Beginner,Available,C3,Introduction to neural network training and foundations.
+B016,Effective Java,Joshua Bloch,Java,Intermediate,Available,C4,Best practices for Java software development.
+B017,Head First Java,Kathy Sierra; Bert Bates; Trisha Gee,Java,Beginner,Available,C5,Object-oriented Java programming.
+B018,Java: The Complete Reference,Herbert Schildt,Java,Intermediate,Issued,C6,Comprehensive Java language reference.
+B019,Learning SQL,Alan Beaulieu,Database,Beginner,Available,D1,SQL queries and relational database basics.
+B020,SQL Cookbook,Anthony Molinaro; Robert de Graaf,Database,Intermediate,Issued,D2,Practical SQL query solutions.
+B021,Database System Concepts,Abraham Silberschatz; Henry Korth; S. Sudarshan,Database,Advanced,Available,D3,"Relational databases, transactions and design."
+B022,Clean Code,Robert C. Martin,Software Engineering,Intermediate,Available,D4,"Readable, maintainable software development."
+B023,The Pragmatic Programmer,David Thomas; Andrew Hunt,Software Engineering,Intermediate,Available,D5,Practical software engineering habits.
+B024,Design Patterns,Erich Gamma; Richard Helm; Ralph Johnson; John Vlissides,Software Engineering,Advanced,Available,D6,Reusable object-oriented design solutions.
+B025,Introduction to Algorithms,Thomas H. Cormen; Charles Leiserson; Ronald Rivest; Clifford Stein,Algorithms,Advanced,Available,E1,Algorithm design and analysis.
+B026,Grokking Algorithms,Aditya Bhargava,Algorithms,Beginner,Available,E2,Illustrated algorithm explanations.
+B027,Algorithms,Robert Sedgewick; Kevin Wayne,Algorithms,Intermediate,Available,E3,Data structures and algorithms with Java.
+B028,Computer Networking: A Top-Down Approach,James Kurose; Keith Ross,Networking,Intermediate,Issued,E4,Internet protocols and network architecture.
+B029,Computer Networks,Andrew Tanenbaum; David Wetherall,Networking,Intermediate,Available,E5,Networking fundamentals and protocols.
+B030,Operating System Concepts,Abraham Silberschatz; Peter Galvin; Greg Gagne,Operating Systems,Intermediate,Available,E6,"Processes, memory and file systems."
+B031,Modern Operating Systems,Andrew Tanenbaum; Herbert Bos,Operating Systems,Advanced,Available,F1,Operating system architecture and principles.
+B032,Speech and Language Processing,Daniel Jurafsky; James Martin,Natural Language Processing,Advanced,Available,F2,"Language modeling, NLP and speech processing."
+B033,Natural Language Processing with Python,Steven Bird; Ewan Klein; Edward Loper,Natural Language Processing,Beginner,Available,F3,Text processing and NLP with Python.
+B034,Natural Language Processing with Transformers,Lewis Tunstall; Leandro von Werra; Thomas Wolf,Natural Language Processing,Intermediate,Available,F4,Transformer models and language applications.
+B035,An Introduction to Statistical Learning,Gareth James; Daniela Witten; Trevor Hastie; Robert Tibshirani,Statistics,Intermediate,Available,F5,Statistical learning and modeling.
+B036,Practical Statistics for Data Scientists,Peter Bruce; Andrew Bruce; Peter Gedeck,Statistics,Intermediate,Issued,F6,Applied statistics for data analysis.
+B037,Naked Statistics,Charles Wheelan,Statistics,Beginner,Available,G1,Accessible introduction to statistical reasoning.
+B038,Data Science from Scratch,Joel Grus,Data Science,Intermediate,Available,G2,Python implementations of data science methods.
+B039,Storytelling with Data,Cole Nussbaumer Knaflic,Data Science,Beginner,Available,G3,Effective data visualization and communication.
+B040,HTML and CSS: Design and Build Websites,Jon Duckett,Web Development,Beginner,Available,G4,Introduction to HTML and CSS web pages.
+B041,Eloquent JavaScript,Marijn Haverbeke,Web Development,Intermediate,Available,G5,JavaScript programming and web development.
+B042,Learning Web Design,Jennifer Niederst Robbins,Web Development,Beginner,Available,G6,Foundations of web design and development.
+B043,Computer Security: Principles and Practice,William Stallings; Lawrie Brown,Cybersecurity,Intermediate,Available,H1,"Security concepts, controls and cryptography."
+B044,Cryptography and Network Security,William Stallings,Cybersecurity,Advanced,Available,H2,Cryptographic algorithms and security protocols.
+B045,The Web Application Hacker's Handbook,Dafydd Stuttard; Marcus Pinto,Cybersecurity,Advanced,Available,H3,Web application security concepts and testing.
